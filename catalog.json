@@ -1,0 +1,27 @@
+{
+ "id": "w029",
+ "title": "孔子廟堂碑",
+ "yomi": "こうしびょうどうひ",
+ "aliases": [
+  "夫子廟堂碑"
+ ],
+ "writer": "虞世南",
+ "writerYomi": "ぐせいなん",
+ "script": "楷書",
+ "era": "唐",
+ "country": "中国",
+ "witnesses": [
+  {
+   "name": "宋拓孔子廟堂碑",
+   "kind": "",
+   "holder": "",
+   "source": "npm-commons",
+   "url": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E5%B8%96000041_%E5%AE%8B%E6%90%A8%E5%A4%AB%E5%AD%90%E5%BB%9F%E5%A0%82%E7%A2%91_%E5%86%8A.pdf",
+   "images": "21 画像",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  }
+ ]
+}
